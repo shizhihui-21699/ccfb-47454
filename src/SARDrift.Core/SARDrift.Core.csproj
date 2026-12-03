@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <RootNamespace>SARDrift.Core</RootNamespace>
+    <AssemblyName>SARDrift.Core</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <Version>1.0.0</Version>
+    <Product>SAR Drift Assistant</Product>
+    <Description>海上搜救漂移推算核心：风致漂移/海流/风生流叠加、不确定度增长、目击融合与搜寻模式规划（全离线）</Description>
+  </PropertyGroup>
+
+</Project>

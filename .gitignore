@@ -16,3 +16,14 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# .NET / C# build artifacts
+bin/
+obj/
+.vs/
+TestResults/
+*.user
+*.suo
+
+# 演示运行产物（由 scripts/run-demo.sh 重新生成）
+output/
