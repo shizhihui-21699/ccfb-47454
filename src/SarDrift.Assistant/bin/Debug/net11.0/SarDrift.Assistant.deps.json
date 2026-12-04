@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "SarDrift.Assistant/1.0.0": {
+        "dependencies": {
+          "SarDrift.Core": "1.0.0"
+        },
+        "runtime": {
+          "SarDrift.Assistant.dll": {}
+        }
+      },
+      "SarDrift.Core/1.0.0": {
+        "runtime": {
+          "SarDrift.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SarDrift.Assistant/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SarDrift.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

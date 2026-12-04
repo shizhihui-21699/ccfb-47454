@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SarDrift.Assistant/SarDrift.Assistant.csproj" />
+    <Project Path="src/SarDrift.Core/SarDrift.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SarDrift.Core.Tests/SarDrift.Core.Tests.csproj" />
+  </Folder>
+</Solution>
